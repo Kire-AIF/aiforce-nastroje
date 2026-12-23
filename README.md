@@ -9,6 +9,7 @@
 | Nástroj | Čo robí / Co dělá |
 |---|---|
 | [KONTRA](kontra/) | Vysvetlí, čo Windows posiela o tebe a kto z počítača komunikuje s internetom. Iba číta. / Vysvětlí, co Windows odesílá o tobě a kdo z počítače komunikuje s internetem. Jen čte. |
+| [AUDIO SAMPLER](audio-sampler/) | Vystrihne a spojí zvuk z videa alebo nahrávky. Pôvodný súbor iba číta. / Vystřihne a spojí zvuk z videa nebo nahrávky. Původní soubor jen čte. |
 
 ## Licencia / Licence
 
